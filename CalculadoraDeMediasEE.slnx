@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../CalculadoraDeMedias.Tests/CalculadoraDeMedias.Tests.csproj" Id="83299501-0988-4ace-974e-c45a0b1b7de5" />
+  <Project Path="CalculadoraDeMediasEE.csproj" />
+</Solution>
